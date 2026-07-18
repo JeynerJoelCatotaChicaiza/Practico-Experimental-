@@ -1,0 +1,16 @@
+C:\Users\OMNISTUDIO\OneDrive\Desktop\AsignacionAsientos uea\bin\Debug\net10.0-windows\AsignacionAsientos uea.exe
+C:\Users\OMNISTUDIO\OneDrive\Desktop\AsignacionAsientos uea\bin\Debug\net10.0-windows\AsignacionAsientos uea.deps.json
+C:\Users\OMNISTUDIO\OneDrive\Desktop\AsignacionAsientos uea\bin\Debug\net10.0-windows\AsignacionAsientos uea.runtimeconfig.json
+C:\Users\OMNISTUDIO\OneDrive\Desktop\AsignacionAsientos uea\bin\Debug\net10.0-windows\AsignacionAsientos uea.dll
+C:\Users\OMNISTUDIO\OneDrive\Desktop\AsignacionAsientos uea\bin\Debug\net10.0-windows\AsignacionAsientos uea.pdb
+C:\Users\OMNISTUDIO\OneDrive\Desktop\AsignacionAsientos uea\obj\Debug\net10.0-windows\AsignacionAsientos_uea.Form1.resources
+C:\Users\OMNISTUDIO\OneDrive\Desktop\AsignacionAsientos uea\obj\Debug\net10.0-windows\AsignacionAsientos uea.csproj.GenerateResource.cache
+C:\Users\OMNISTUDIO\OneDrive\Desktop\AsignacionAsientos uea\obj\Debug\net10.0-windows\AsignacionAsientos uea.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\OMNISTUDIO\OneDrive\Desktop\AsignacionAsientos uea\obj\Debug\net10.0-windows\AsignacionAsientos uea.AssemblyInfoInputs.cache
+C:\Users\OMNISTUDIO\OneDrive\Desktop\AsignacionAsientos uea\obj\Debug\net10.0-windows\AsignacionAsientos uea.AssemblyInfo.cs
+C:\Users\OMNISTUDIO\OneDrive\Desktop\AsignacionAsientos uea\obj\Debug\net10.0-windows\AsignacionAsientos uea.csproj.CoreCompileInputs.cache
+C:\Users\OMNISTUDIO\OneDrive\Desktop\AsignacionAsientos uea\obj\Debug\net10.0-windows\AsignacionAsientos uea.dll
+C:\Users\OMNISTUDIO\OneDrive\Desktop\AsignacionAsientos uea\obj\Debug\net10.0-windows\refint\AsignacionAsientos uea.dll
+C:\Users\OMNISTUDIO\OneDrive\Desktop\AsignacionAsientos uea\obj\Debug\net10.0-windows\AsignacionAsientos uea.pdb
+C:\Users\OMNISTUDIO\OneDrive\Desktop\AsignacionAsientos uea\obj\Debug\net10.0-windows\AsignacionAsientos uea.genruntimeconfig.cache
+C:\Users\OMNISTUDIO\OneDrive\Desktop\AsignacionAsientos uea\obj\Debug\net10.0-windows\ref\AsignacionAsientos uea.dll
